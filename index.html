@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Copyright 2026 Umberto Gotti. Licensed under the Apache License, Version 2.0. -->
+<!-- Copyright 2026 Umberto Gotti. All rights reserved. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -21,15 +21,15 @@
   <!-- The preview's picture, copied beside the page as it is built. -->
   
   <!-- The tab's icon: a leader, red as the map draws it, and its followers. -->
-  <link rel="icon" href="/favicon-5a4f6f3f6a31eeeb.svg" integrity="sha384-E8ceCV2JXm28aleXX3k83RI5pBTHyJbHiFvdlGT3DCDCF40vzPBwiDEne7gfKPG1"/>
+  <link rel="icon" href="/favicon-d9066514863c7aab.svg" integrity="sha384-AUtfQq59A1NNqiFaQsyusAdmtXtXY3zy4sCRkbDtxDIiJue+aAw9c6p2nTt/+nC5"/>
   <!-- The page's wasm: built in the hardened web profile and shrunk by wasm-opt
        for a release, in the dev profile otherwise. wasm-opt is told the
        features Rust's wasm target uses by default, and no others. -->
   
 <script type="module">
-import init, * as bindings from '/browser-ui-4c07607adc1bbfad.js';
+import init, * as bindings from '/browser-ui-8bbaf15447bcf25a.js';
 
-const wasm = await init({ module_or_path: '/browser-ui-21ce0fdc66d75019_bg.wasm' });
+const wasm = await init({ module_or_path: '/browser-ui-2f48deab1c4b6bb2_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -42,7 +42,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1b1b; }
     canvas#raft { display: block; width: 100%; height: 100%; }
   </style>
-<link rel="modulepreload" href="/browser-ui-4c07607adc1bbfad.js" crossorigin="anonymous" integrity="sha384-vjeikIgVg+cHdanuiEfwNCyLYsHu8346+7RxOxoMkuus2BNhMqAhT+Ipw+sVBB3D"><link rel="preload" href="/browser-ui-21ce0fdc66d75019_bg.wasm" crossorigin="anonymous" integrity="sha384-+CGoL+h8f7O/1N7W07JKVkSJiBAspB9qgVQDkW+ZWfHnAnt594FVNZpbHL/oplmO" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/browser-ui-8bbaf15447bcf25a.js" crossorigin="anonymous" integrity="sha384-nLWKiyXSEa+dpmjMUC7hzLLaA3elLxQfKaNeMSAe19yu6aIApwDF/X4Mg0gXEsU+"><link rel="preload" href="/browser-ui-2f48deab1c4b6bb2_bg.wasm" crossorigin="anonymous" integrity="sha384-hDFHUY3WQLoEkC+kan9X02Ow72vXIbSKLrFDFpUzCRGsuA8HEt3YyfBDn1iTYrP2" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="raft"></canvas>
   <noscript>
