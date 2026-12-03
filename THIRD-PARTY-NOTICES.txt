@@ -642,7 +642,7 @@ Used by:
   - raft-ed25519 0.1.0
   - raft-faction 0.1.0
   - raft-padrino 0.1.0
-  - simulated-deployment 1.4.0
+  - simulated-deployment 1.5.0
   - tailor 0.1.0
   - types 0.1.0
 --------------------------------------------------------------------------------
