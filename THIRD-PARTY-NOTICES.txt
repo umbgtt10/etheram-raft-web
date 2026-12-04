@@ -634,7 +634,13 @@ Used by:
 Apache License 2.0
 Used by:
   - etheram-core 0.1.0
+  - clients 0.1.0
+  - discovery 0.1.0
+  - election 0.1.0
   - event-log 0.1.0
+  - joining 0.1.0
+  - kernel 0.1.0
+  - membership 0.1.0
   - node-infra 0.1.0
   - node 0.1.0
   - raft-beggar 0.1.0
@@ -642,8 +648,12 @@ Used by:
   - raft-ed25519 0.1.0
   - raft-faction 0.1.0
   - raft-padrino 0.1.0
-  - simulated-deployment 1.5.0
+  - reads 0.1.0
+  - replication 0.1.0
+  - simulated-deployment 1.7.0
+  - snapshots 0.1.0
   - tailor 0.1.0
+  - transfer 0.1.0
   - types 0.1.0
 --------------------------------------------------------------------------------
 Apache License
@@ -1291,7 +1301,7 @@ DEALINGS IN THE SOFTWARE.
 ================================================================================
 MIT License
 Used by:
-  - sha2 0.11.2
+  - sha2 0.11.3
 --------------------------------------------------------------------------------
 Copyright (c) 2016-2026 The RustCrypto Project Developers
 Copyright (c) 2016 Artyom Pavlov
@@ -2268,7 +2278,7 @@ Used by:
   - adler2 2.0.1
   - itoa 1.0.19
   - once_cell 1.21.4
-  - pin-project-lite 0.2.18
+  - pin-project-lite 0.2.19
   - proc-macro2 1.0.107
   - quote 1.0.47
   - send_wrapper 0.6.0
