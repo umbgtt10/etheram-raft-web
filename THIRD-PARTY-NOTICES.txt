@@ -634,7 +634,17 @@ Used by:
 Apache License 2.0
 Used by:
   - etheram-core 0.1.0
+  - etheram-cache-memory 0.1.0
+  - etheram-client-memory 0.1.0
+  - etheram-sim 0.1.0
+  - etheram-storage-memory 0.1.0
+  - etheram-storage-schema 0.1.0
+  - etheram-timer-memory 0.1.0
+  - catch-up-books 0.1.0
   - clients 0.1.0
+  - cluster-books 0.1.0
+  - consensus-books 0.1.0
+  - credentials-books 0.1.0
   - discovery 0.1.0
   - election 0.1.0
   - event-log 0.1.0
@@ -643,16 +653,11 @@ Used by:
   - membership 0.1.0
   - node-infra 0.1.0
   - node 0.1.0
-  - raft-beggar 0.1.0
-  - raft-cartel 0.1.0
   - raft-ed25519 0.1.0
-  - raft-faction 0.1.0
-  - raft-padrino 0.1.0
   - reads 0.1.0
   - replication 0.1.0
-  - simulated-deployment 1.7.0
+  - simulated-deployment 1.8.0
   - snapshots 0.1.0
-  - tailor 0.1.0
   - transfer 0.1.0
   - types 0.1.0
 --------------------------------------------------------------------------------
@@ -2088,15 +2093,15 @@ MIT License
 Used by:
   - accesskit 0.25.2
   - beggar 0.6.1
-  - cartel 0.6.2
+  - cartel 0.10.0
   - ecolor 0.37.0
   - eframe 0.37.0
   - egui 0.37.0
   - egui_glow 0.37.0
   - emath 0.37.0
   - epaint 0.37.0
-  - faction 0.14.3
-  - padrino 0.6.0
+  - faction 0.15.0
+  - padrino 0.7.0
   - profiling 1.0.18
 --------------------------------------------------------------------------------
 MIT License
@@ -2285,7 +2290,7 @@ Used by:
   - serde 1.0.229
   - serde_core 1.0.229
   - serde_derive 1.0.229
-  - serde_json 1.0.154
+  - serde_json 1.0.157
   - syn 3.0.10
   - thiserror-impl 2.0.21
   - thiserror 2.0.21
