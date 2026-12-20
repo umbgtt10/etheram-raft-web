@@ -647,7 +647,6 @@ Used by:
   - credentials-books 0.1.0
   - discovery 0.1.0
   - election 0.1.0
-  - event-log 0.1.0
   - joining 0.1.0
   - kernel 0.1.0
   - membership 0.1.0
@@ -656,7 +655,7 @@ Used by:
   - raft-ed25519 0.1.0
   - reads 0.1.0
   - replication 0.1.0
-  - simulated-deployment 1.8.0
+  - simulated-deployment 1.9.0
   - snapshots 0.1.0
   - transfer 0.1.0
   - types 0.1.0
@@ -2093,7 +2092,7 @@ MIT License
 Used by:
   - accesskit 0.25.2
   - beggar 0.6.1
-  - cartel 0.10.0
+  - cartel 0.11.0
   - ecolor 0.37.0
   - eframe 0.37.0
   - egui 0.37.0

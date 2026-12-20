@@ -27,9 +27,9 @@
        features Rust's wasm target uses by default, and no others. -->
   
 <script type="module">
-import init, * as bindings from '/browser-ui-930bd37aede11152.js';
+import init, * as bindings from '/raft-page-96f4f1efd29bfdb1.js';
 
-const wasm = await init({ module_or_path: '/browser-ui-bbdce8e3407620fd_bg.wasm' });
+const wasm = await init({ module_or_path: '/raft-page-ef0a8f44780cf39d_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -42,7 +42,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1b1b; }
     canvas#raft { display: block; width: 100%; height: 100%; }
   </style>
-<link rel="modulepreload" href="/browser-ui-930bd37aede11152.js" crossorigin="anonymous" integrity="sha384-HRuDY8EyM5dEGwLUpaphtVpCKeuaFJkNqHrNSAwsJTKUcTq7O0DIGO0a3Zb58vzr"><link rel="preload" href="/browser-ui-bbdce8e3407620fd_bg.wasm" crossorigin="anonymous" integrity="sha384-KBq0KmxFmrzSIlLMkvRSWNFM0O/ibr0vWIlyPkn0QCs28Vpf+8gDfKmwxzQjycaJ" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/raft-page-96f4f1efd29bfdb1.js" crossorigin="anonymous" integrity="sha384-rPVGO3waDqgxej6KFXZynHq9+ER70aiRws1U5YeN087q+F/Q1/ElWR2wFHmvAcIR"><link rel="preload" href="/raft-page-ef0a8f44780cf39d_bg.wasm" crossorigin="anonymous" integrity="sha384-wMmr+BvWrj2rzpXQ9uvcV8IPiysefyQIqBwLRorxQE2zY6CEu4iSPy7fb6rB9nJB" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="raft"></canvas>
   <noscript>
