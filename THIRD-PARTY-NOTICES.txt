@@ -1,7 +1,7 @@
 THIRD-PARTY NOTICES
 
-The page served at https://raft.umbertogotti.dev is compiled Rust, and links
-the third-party crates below into its WebAssembly. Each is under the license
+The page published with this file is compiled Rust, and links the
+third-party crates below into its WebAssembly. Each is under the license
 whose text follows; their notices travel with the page, as their licenses ask.
 The page's own code is not among them, and is not offered under these terms.
 
