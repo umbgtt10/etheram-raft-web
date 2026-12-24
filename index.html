@@ -29,7 +29,7 @@
 <script type="module">
 import init, * as bindings from '/raft-page-2fab9d0b92db84c4.js';
 
-const wasm = await init({ module_or_path: '/raft-page-64cdcd50bb5ee900_bg.wasm' });
+const wasm = await init({ module_or_path: '/raft-page-3e58e959a9233f63_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -42,7 +42,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1b1b; }
     canvas#raft { display: block; width: 100%; height: 100%; }
   </style>
-<link rel="modulepreload" href="/raft-page-2fab9d0b92db84c4.js" crossorigin="anonymous" integrity="sha384-Vf+vF7yVlOUMvG379elWgpUwsvxMVuGUWAG96AqnpNOIqkW0aJMq3pr7QCUnMmLC"><link rel="preload" href="/raft-page-64cdcd50bb5ee900_bg.wasm" crossorigin="anonymous" integrity="sha384-33hf4LJrcuJlHe4cnmfext0Udb922mboK/7DxptdRjI79PfIzPn+3BA0pWxKmNLd" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/raft-page-2fab9d0b92db84c4.js" crossorigin="anonymous" integrity="sha384-Vf+vF7yVlOUMvG379elWgpUwsvxMVuGUWAG96AqnpNOIqkW0aJMq3pr7QCUnMmLC"><link rel="preload" href="/raft-page-3e58e959a9233f63_bg.wasm" crossorigin="anonymous" integrity="sha384-hbGcIL91tWv5Qh17ZEFBa7WrogS+aOf0HiF9BWsYJExkdhLWG/owThporUs1C8GW" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="raft"></canvas>
   <noscript>
