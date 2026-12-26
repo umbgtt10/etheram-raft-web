@@ -640,11 +640,7 @@ Used by:
   - etheram-storage-memory 0.1.0
   - etheram-storage-schema 0.1.0
   - etheram-timer-memory 0.1.0
-  - catch-up-books 0.1.0
   - clients 0.1.0
-  - cluster-books 0.1.0
-  - consensus-books 0.1.0
-  - credentials-books 0.1.0
   - discovery 0.1.0
   - election 0.1.0
   - infra 0.1.0
@@ -654,7 +650,11 @@ Used by:
   - node-builders 0.1.0
   - node 0.1.0
   - ports 0.1.0
+  - raft-beggar 0.1.0
+  - raft-cartel 0.1.0
   - raft-ed25519 0.1.0
+  - raft-faction 0.1.0
+  - raft-padrino 0.1.0
   - reads 0.1.0
   - replication 0.1.0
   - simulated-deployment 1.10.0
