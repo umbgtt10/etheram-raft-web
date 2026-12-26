@@ -657,7 +657,7 @@ Used by:
   - raft-ed25519 0.1.0
   - reads 0.1.0
   - replication 0.1.0
-  - simulated-deployment 1.9.0
+  - simulated-deployment 1.10.0
   - snapshots 0.1.0
   - transfer 0.1.0
   - types 0.1.0
