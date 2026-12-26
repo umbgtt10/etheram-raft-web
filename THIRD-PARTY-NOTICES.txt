@@ -647,11 +647,13 @@ Used by:
   - credentials-books 0.1.0
   - discovery 0.1.0
   - election 0.1.0
+  - infra 0.1.0
   - joining 0.1.0
   - kernel 0.1.0
   - membership 0.1.0
-  - node-infra 0.1.0
+  - node-builders 0.1.0
   - node 0.1.0
+  - ports 0.1.0
   - raft-ed25519 0.1.0
   - reads 0.1.0
   - replication 0.1.0
